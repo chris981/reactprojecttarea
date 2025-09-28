@@ -1,0 +1,114 @@
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { 
+  margin: 0; 
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial; 
+  color: #111827; 
+  background: #ffffff; 
+}
+.container { 
+  max-width: 1080px; 
+  margin: 0 auto; 
+  padding: 24px; 
+}
+.section h1 { 
+  font-size: 2rem; 
+  margin: 0 0 8px; 
+}
+.section p, .section li { 
+  line-height: 1.6; 
+}
+
+/* Nav */
+.navbar { 
+  border-bottom: 1px solid #e5e7eb; 
+  background: rgba(249,250,251,.8);
+  backdrop-filter: blur(6px); 
+  position: sticky; 
+  top: 0; 
+  z-index: 20; 
+}
+.navbar__inner { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 16px 32px; /* más grande */
+  max-width: 1080px; 
+  margin: 0 auto; 
+}
+.brand { 
+  font-weight: 700; 
+  text-decoration: none; 
+  color: inherit; 
+  font-size: 1.25rem; /* marca más grande */
+}
+.nav { 
+  display: flex; 
+  gap: 10px; /* un poquito más de espacio */
+}
+.nav__link { 
+  padding: 10px 16px; /* más espacio interno */
+  border-radius: 12px; 
+  text-decoration: none; 
+  color: #374151; 
+  font-size: 1rem; /* letras un poco más grandes */
+  transition: background .2s ease, color .2s ease; 
+}
+.nav__link:hover { 
+  background: #e5e7eb; 
+}
+.nav__link--active { 
+  background: #111827; 
+  color: #fff; 
+}
+
+/* Footer */
+.footer { 
+  border-top: 1px solid #e5e7eb; 
+  margin-top: 24px; 
+}
+.footer__inner { 
+  max-width: 1080px; 
+  margin: 0 auto; 
+  padding: 20px 24px; 
+  color: #6b7280; 
+}
+
+/* Forms */
+.form { 
+  display: grid; 
+  gap: 12px; 
+  max-width: 520px; 
+}
+.form label { 
+  display: grid; 
+  gap: 6px; 
+  font-size: .95rem; 
+}
+.form input, .form textarea { 
+  border: 1px solid #e5e7eb; 
+  border-radius: 12px;
+  padding: 10px 12px; 
+}
+.form input:focus, .form textarea:focus { 
+  border-color: #111827; 
+}
+.button, button { 
+  padding: 10px 14px; 
+  border-radius: 12px; 
+  border: 1px solid #111827; 
+  background: #111827; 
+  color: #fff; 
+  text-decoration: none; 
+}
+.button:hover, button:hover { 
+  background: #374151;
+  border-color: #374151;
+}
+.button:disabled, button:disabled { 
+  background: #9ca3af;
+  border-color: #9ca3af;
+  cursor: not-allowed;
+}
+
